@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voltia | Énergie intelligente pour les entreprises</title>
+  <meta name="description" content="Voltia accompagne les entreprises pour mieux gérer leur énergie : audit énergétique, suivi intelligent de la consommation et conseil durable.">
+  <meta name="theme-color" content="#1769e0">
+
+  <!-- Réseaux sociaux -->
+  <meta property="og:title" content="Voltia | Énergie intelligente">
+  <meta property="og:description" content="Audit, suivi et conseil pour une consommation énergétique responsable.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero.svg">
+
+  <!-- Favicon intégré (aucun fichier supplémentaire) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='16'%20fill='%231769e0'/%3E%3Cpath%20d='M36%208%2018%2036h12l-4%2020%2020-30H34z'%20fill='%23fff'/%3E%3C/svg%3E">
+
+  <!-- Police -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+
+  <!-- Indique au CSS que JavaScript est actif (les animations d'apparition en dépendent) -->
+  <script>document.documentElement.classList.add("js");</script>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#accueil" aria-label="Voltia, retour à l'accueil">
+        <svg class="logo-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+          <rect width="24" height="24" rx="7" fill="currentColor"/>
+          <path d="M13.5 3.5 6.5 13.5h4.5l-1 7 7.5-10.5H12.5z" fill="#fff"/>
+        </svg>
+        <span>voltia<span class="dot">.</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#equipe">Équipe</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-small header-cta" href="#contact" data-modal-open data-track="header_devis">Demander un devis</a>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ========== ACCUEIL ========== -->
+    <section id="accueil" class="hero" aria-labelledby="titre-hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Énergie intelligente pour entreprises</p>
+          <h1 id="titre-hero">L'énergie de demain,<br><span class="gradient-text">dès aujourd'hui.</span></h1>
+          <p class="lead">Des solutions simples pour une consommation énergétique responsable : mesurez, comprenez et réduisez vos dépenses.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#services" data-track="hero_services">Découvrir nos services</a>
+            <a class="btn btn-outline" href="#contact" data-track="hero_contact">Nous contacter</a>
+          </div>
+
+          <dl class="hero-stats">
+            <div>
+              <dt>Économies moyennes</dt>
+              <dd><span data-count="30" data-prefix="−" data-suffix=" %">−30&nbsp;%</span></dd>
+            </div>
+            <div>
+              <dt>Clients accompagnés</dt>
+              <dd><span data-count="120" data-suffix="+">120+</span></dd>
+            </div>
+            <div>
+              <dt>Suivi en continu</dt>
+              <dd>24/7</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-visual">
+          <img src="images/hero.svg" alt="Panneaux solaires sous le soleil" width="1000" height="700">
+          <figcaption class="floating-card" aria-hidden="true">
+            <span class="pulse"></span>
+            Consommation en baisse ce mois-ci
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== À PROPOS ========== -->
+    <section id="apropos" class="section" aria-labelledby="titre-apropos">
+      <div class="container about-grid">
+        <div class="reveal">
+          <p class="eyebrow">À propos</p>
+          <h2 id="titre-apropos">Mieux gérer l'énergie, durablement</h2>
+          <p>
+            Voltia accompagne les entreprises pour mieux gérer leur énergie,
+            réduire leurs dépenses et limiter leur impact environnemental.
+          </p>
+          <p>
+            Notre équipe mêle ingénieurs et développeurs pour transformer vos
+            données de consommation en actions concrètes, simples à suivre.
+          </p>
+        </div>
+
+        <ul class="values reveal">
+          <li>
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>
+            </span>
+            <div>
+              <h3>Simplicité</h3>
+              <p>Des outils clairs, sans jargon, accessibles à toute l'entreprise.</p>
+            </div>
+          </li>
+          <li>
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.7 5-7"/></svg>
+            </span>
+            <div>
+              <h3>Responsabilité</h3>
+              <p>Chaque recommandation réduit aussi votre empreinte carbone.</p>
+            </div>
+          </li>
+          <li>
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>
+            </span>
+            <div>
+              <h3>Résultats mesurables</h3>
+              <p>Des indicateurs précis pour suivre vos économies mois après mois.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section id="services" class="section section-alt" aria-labelledby="titre-services">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Services</p>
+          <h2 id="titre-services">Nos services</h2>
+          <p class="section-intro">Trois étapes complémentaires pour passer de la mesure à l'économie.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <img src="images/audit.svg" alt="Graphique d'audit énergétique" width="600" height="400" loading="lazy">
+            <div class="card-body">
+              <span class="card-number" aria-hidden="true">01</span>
+              <h3>Audit énergétique</h3>
+              <p>Analyser la consommation et identifier les économies possibles.</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <img src="images/suivi.svg" alt="Écran de suivi de consommation" width="600" height="400" loading="lazy">
+            <div class="card-body">
+              <span class="card-number" aria-hidden="true">02</span>
+              <h3>Suivi intelligent</h3>
+              <p>Contrôler la consommation avec des outils simples et modernes.</p>
+            </div>
+          </article>
+          <article class="card reveal">
+            <img src="images/conseil.svg" alt="Éoliennes dans un paysage vert" width="600" height="400" loading="lazy">
+            <div class="card-body">
+              <span class="card-number" aria-hidden="true">03</span>
+              <h3>Conseil durable</h3>
+              <p>Adopter des pratiques plus économiques et écologiques.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CHIFFRES (compteurs animés) ========== -->
+    <section id="chiffres" class="stats" aria-labelledby="titre-chiffres">
+      <div class="container">
+        <h2 id="titre-chiffres" class="visually-hidden">Voltia en chiffres</h2>
+        <dl class="stats-grid">
+          <div class="reveal">
+            <dt>Audits réalisés</dt>
+            <dd><span data-count="240" data-suffix="+">240+</span></dd>
+          </div>
+          <div class="reveal">
+            <dt>MWh économisés par an</dt>
+            <dd><span data-count="850">850</span></dd>
+          </div>
+          <div class="reveal">
+            <dt>Tonnes de CO₂ évitées</dt>
+            <dd><span data-count="1200">1&nbsp;200</span></dd>
+          </div>
+          <div class="reveal">
+            <dt>Clients satisfaits</dt>
+            <dd><span data-count="98" data-suffix=" %">98&nbsp;%</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ========== TÉMOIGNAGES (carrousel) ========== -->
+    <section id="temoignages" class="section section-alt" aria-labelledby="titre-temoignages">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Témoignages</p>
+          <h2 id="titre-temoignages">Ils nous font confiance</h2>
+          <p class="section-intro">Ce que disent nos clients (témoignages fictifs).</p>
+        </header>
+
+        <div class="carousel reveal" role="region" aria-roledescription="carrousel" aria-label="Témoignages clients">
+          <div class="carousel-viewport">
+            <div class="carousel-track" aria-live="off">
+              <div class="slide" role="group" aria-roledescription="diapositive" aria-label="1 sur 4">
+                <figure class="testimonial">
+                  <span class="stars" role="img" aria-label="Note : 5 sur 5">★★★★★</span>
+                  <blockquote>
+                    <p>L'audit de Voltia nous a montré que la climatisation consommait presque la moitié de notre facture. Dès le deuxième mois, nous avons gagné 28&nbsp;%.</p>
+                  </blockquote>
+                  <figcaption>
+                    <span class="avatar" aria-hidden="true">SG</span>
+                    <span><strong>Salma Gharbi</strong><br><span class="who">Directrice, Hôtel Les Dunes</span></span>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="slide" role="group" aria-roledescription="diapositive" aria-label="2 sur 4">
+                <figure class="testimonial">
+                  <span class="stars" role="img" aria-label="Note : 5 sur 5">★★★★★</span>
+                  <blockquote>
+                    <p>Le tableau de bord est limpide. Mes équipes voient en direct l'effet de chaque changement et les alertes nous évitent les mauvaises surprises.</p>
+                  </blockquote>
+                  <figcaption>
+                    <span class="avatar" aria-hidden="true">KJ</span>
+                    <span><strong>Karim Jebali</strong><br><span class="who">Responsable technique, Textile du Sahel</span></span>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="slide" role="group" aria-roledescription="diapositive" aria-label="3 sur 4">
+                <figure class="testimonial">
+                  <span class="stars" role="img" aria-label="Note : 4 sur 5">★★★★☆</span>
+                  <blockquote>
+                    <p>Une équipe à l'écoute, sans jargon. Les conseils sur l'éclairage et le froid ont été simples à appliquer et rentabilisés en quelques mois.</p>
+                  </blockquote>
+                  <figcaption>
+                    <span class="avatar" aria-hidden="true">NB</span>
+                    <span><strong>Nour Ben Amor</strong><br><span class="who">Gérante, Supermarché Médina</span></span>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="slide" role="group" aria-roledescription="diapositive" aria-label="4 sur 4">
+                <figure class="testimonial">
+                  <span class="stars" role="img" aria-label="Note : 5 sur 5">★★★★★</span>
+                  <blockquote>
+                    <p>Voltia nous a aidés à choisir des solutions plus écologiques sans augmenter notre budget. Un vrai partenaire sur le long terme.</p>
+                  </blockquote>
+                  <figcaption>
+                    <span class="avatar" aria-hidden="true">WC</span>
+                    <span><strong>Walid Chaabane</strong><br><span class="who">Directeur général, Clinique El Amal</span></span>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-controls">
+            <button class="carousel-btn" type="button" data-carousel="prev" aria-label="Témoignage précédent">‹</button>
+            <div class="carousel-dots"></div>
+            <button class="carousel-btn" type="button" data-carousel="next" aria-label="Témoignage suivant">›</button>
+            <button class="carousel-btn carousel-toggle" type="button" data-carousel="toggle" aria-label="Mettre le défilement en pause">❚❚</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ÉQUIPE ========== -->
+    <section id="equipe" class="section" aria-labelledby="titre-equipe">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Équipe</p>
+          <h2 id="titre-equipe">Notre équipe</h2>
+          <p class="section-intro">Des profils complémentaires, réunis par la même passion.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card team reveal">
+            <img src="images/amine.svg" alt="Portrait d'Amine Ben Salem" width="600" height="400" loading="lazy">
+            <div class="card-body">
+              <h3>Amine Ben Salem</h3>
+              <p class="role">Directeur</p>
+            </div>
+          </article>
+          <article class="card team reveal">
+            <img src="images/sarah.svg" alt="Portrait de Sarah Mansour" width="600" height="400" loading="lazy">
+            <div class="card-body">
+              <h3>Sarah Mansour</h3>
+              <p class="role">Ingénieure énergie</p>
+            </div>
+          </article>
+          <article class="card team reveal">
+            <img src="images/yassine.svg" alt="Portrait de Yassine Trabelsi" width="600" height="400" loading="lazy">
+            <div class="card-body">
+              <h3>Yassine Trabelsi</h3>
+              <p class="role">Développeur web</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== APPEL À L'ACTION (ouvre la modale) ========== -->
+    <section class="cta" aria-labelledby="titre-cta">
+      <div class="container cta-inner reveal">
+        <h2 id="titre-cta">Prêt à réduire votre facture d'énergie&nbsp;?</h2>
+        <p>Recevez un devis personnalisé en moins de 48&nbsp;heures, sans engagement.</p>
+        <div class="cta-actions">
+          <button class="btn btn-light" type="button" data-modal-open data-track="cta_devis_gratuit">Demander un devis gratuit</button>
+          <a class="btn btn-ghost-light" href="pages/devis.html" data-track="cta_estimer">Estimer mon devis en ligne</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section section-alt" aria-labelledby="titre-contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 id="titre-contact">Contactez-nous</h2>
+          <p class="section-intro">Une question, un projet ? Décrivez-nous votre besoin, nous répondons sous 48&nbsp;heures.</p>
+
+          <address class="contact-list">
+            <p>
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              </span>
+              <a href="mailto:contact@voltia.example">contact@voltia.example</a>
+            </p>
+            <p>
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              </span>
+              <a href="tel:+21600000000">+216&nbsp;00&nbsp;000&nbsp;000</a>
+            </p>
+            <p>
+              <span class="icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <span>Sousse, Tunisie (adresse fictive)</span>
+            </p>
+          </address>
+        </div>
+
+        <div class="reveal">
+          <form class="form" id="form-contact" action="php/contact.php" method="post" data-php="contact.php" data-success="#contact-succes">
+            <input type="hidden" name="source" value="contact">
+            <div class="field">
+              <label for="nom">Nom complet</label>
+              <input id="nom" name="nom" type="text" placeholder="Ex. : Salma Gharbi" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+              <label for="email">Adresse e-mail</label>
+              <input id="email" name="email" type="email" placeholder="vous@entreprise.com" autocomplete="email" required>
+            </div>
+
+            <div class="field">
+              <label for="tel">Téléphone <span class="optional">(facultatif)</span></label>
+              <input id="tel" name="tel" type="tel" inputmode="tel" placeholder="Ex. : 98 123 456" autocomplete="tel">
+            </div>
+
+            <div class="field">
+              <label for="sujet">Sujet</label>
+              <select id="sujet" name="sujet" required>
+                <option value="" selected disabled>Choisir un sujet…</option>
+                <option>Audit énergétique</option>
+                <option>Suivi intelligent</option>
+                <option>Conseil durable</option>
+                <option>Autre demande</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" minlength="20" maxlength="500" placeholder="Décrivez votre besoin (20 caractères minimum)…" required></textarea>
+            </div>
+
+            <div class="consent">
+              <input id="rgpd" name="rgpd" type="checkbox" required>
+              <label for="rgpd">J'accepte que mes informations soient utilisées pour me répondre.</label>
+            </div>
+
+            <!-- Champ piège : invisible pour les humains, rempli par les robots -->
+            <div class="hp" aria-hidden="true">
+              <label for="website">Ne pas remplir</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button class="btn btn-block" type="submit" data-track="contact_envoyer">Envoyer le message</button>
+          </form>
+
+          <div class="form form-success" id="contact-succes" role="status" tabindex="-1" hidden>
+            <span class="success-icon" aria-hidden="true">✓</span>
+            <h3>Merci <span data-name></span> !</h3>
+            <p data-message>Votre message a bien été envoyé. Nous vous répondons sous 48&nbsp;heures.</p>
+            <button class="btn btn-outline" type="button" data-form-reset>Envoyer un autre message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo logo-light" href="#accueil" aria-label="Voltia, retour en haut">
+          <svg class="logo-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+            <rect width="24" height="24" rx="7" fill="currentColor"/>
+            <path d="M13.5 3.5 6.5 13.5h4.5l-1 7 7.5-10.5H12.5z" fill="#0b1b3a"/>
+          </svg>
+          <span>voltia<span class="dot">.</span></span>
+        </a>
+        <p class="footer-text">L'énergie de demain, dès aujourd'hui.</p>
+      </div>
+
+      <nav aria-label="Navigation du pied de page">
+        <h2 class="footer-title">Navigation</h2>
+        <ul>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#temoignages">Témoignages</a></li>
+          <li><a href="#equipe">Équipe</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Informations légales">
+        <h2 class="footer-title">Informations</h2>
+        <ul>
+          <li><a href="pages/devis.html">Devis automatique</a></li>
+          <li><a href="pages/mentions.html">Mentions légales</a></li>
+          <li><a href="php/admin.php">Administration</a></li>
+          <li><a href="mailto:contact@voltia.example">contact@voltia.example</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Voltia — Mini-projet HTML5, CSS3, JavaScript et PHP, ISSAT Sousse</p>
+      <a href="#accueil">Retour en haut ↑</a>
+    </div>
+  </footer>
+
+  <!-- ========== MODALE (call-to-action) ========== -->
+  <dialog class="modal" id="modal-devis" aria-labelledby="modal-titre">
+    <div class="modal-box">
+      <button class="modal-close" type="button" data-modal-close aria-label="Fermer la fenêtre">×</button>
+
+      <div class="modal-head">
+        <p class="eyebrow">Devis gratuit</p>
+        <h2 id="modal-titre">Demandez votre devis</h2>
+        <p class="section-intro">Réponse sous 48&nbsp;heures, sans engagement.</p>
+        <a class="modal-alt" href="pages/devis.html">Ou obtenez une estimation immédiate avec un compte →</a>
+      </div>
+
+      <form class="form" id="form-devis" action="php/contact.php" method="post" data-php="contact.php" data-success="#devis-succes">
+        <input type="hidden" name="source" value="modale">
+        <div class="field">
+          <label for="m-nom">Nom complet</label>
+          <input id="m-nom" name="nom" type="text" placeholder="Ex. : Salma Gharbi" autocomplete="name" required>
+        </div>
+
+        <div class="field">
+          <label for="m-email">Adresse e-mail</label>
+          <input id="m-email" name="email" type="email" placeholder="vous@entreprise.com" autocomplete="email" required>
+        </div>
+
+        <div class="field">
+          <label for="m-tel">Téléphone <span class="optional">(facultatif)</span></label>
+          <input id="m-tel" name="tel" type="tel" inputmode="tel" placeholder="Ex. : 98 123 456" autocomplete="tel">
+        </div>
+
+        <div class="field">
+          <label for="m-sujet">Votre besoin</label>
+          <select id="m-sujet" name="sujet" required>
+            <option value="" selected disabled>Choisir un service…</option>
+            <option>Audit énergétique</option>
+            <option>Suivi intelligent</option>
+            <option>Conseil durable</option>
+          </select>
+        </div>
+
+        <div class="hp" aria-hidden="true">
+          <label for="m-website">Ne pas remplir</label>
+          <input id="m-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <button class="btn btn-block" type="submit" data-track="modale_envoyer">Recevoir mon devis</button>
+      </form>
+
+      <div class="form-success" id="devis-succes" role="status" tabindex="-1" hidden>
+        <span class="success-icon" aria-hidden="true">✓</span>
+        <h3>Merci <span data-name></span> !</h3>
+        <p data-message>Votre demande de devis est enregistrée. Un conseiller Voltia vous recontacte sous 48&nbsp;heures.</p>
+        <button class="btn" type="button" data-modal-close>Fermer</button>
+      </div>
+    </div>
+  </dialog>
+
+  <a class="to-top" href="#accueil" aria-label="Retour en haut de la page">↑</a>
+
+</body>
+</html>

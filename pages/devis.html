@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Devis automatique | Voltia</title>
+  <meta name="description" content="Créez votre espace client Voltia, renseignez les données de votre entreprise et obtenez un devis et une estimation d'économies immédiats.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='16'%20fill='%231769e0'/%3E%3Cpath%20d='M36%208%2018%2036h12l-4%2020%2020-30H34z'%20fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../js/script.js" defer></script>
+  <script src="../js/devis.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a class="logo" href="../index.html" aria-label="Voltia, retour à l'accueil">
+        <svg class="logo-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+          <rect width="24" height="24" rx="7" fill="currentColor"/>
+          <path d="M13.5 3.5 6.5 13.5h4.5l-1 7 7.5-10.5H12.5z" fill="#fff"/>
+        </svg>
+        <span>voltia<span class="dot">.</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="../index.html#apropos">À propos</a></li>
+          <li><a href="../index.html#services">Services</a></li>
+          <li><a href="../index.html#equipe">Équipe</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-small header-cta" href="../index.html#contact">Parler à un conseiller</a>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  </header>
+
+  <main id="contenu">
+    <section class="page devis-page" id="devis-app" aria-labelledby="titre-devis">
+      <div class="container devis-wrap">
+
+        <header class="section-head no-print">
+          <p class="eyebrow">Devis automatique</p>
+          <h1 id="titre-devis">Votre devis en 3 étapes</h1>
+          <p class="section-intro">Créez votre espace client, décrivez votre entreprise : votre estimation d'économies et votre devis s'affichent immédiatement.</p>
+        </header>
+
+        <noscript>
+          <p class="notice">Le devis automatique nécessite JavaScript et PHP. Activez-le dans votre navigateur ou <a href="../index.html#contact">contactez-nous</a>.</p>
+        </noscript>
+
+        <!-- Indicateur de progression -->
+        <ol class="stepper no-print" aria-label="Progression">
+          <li class="is-current" aria-current="step"><span class="step-num">1</span> Compte</li>
+          <li><span class="step-num">2</span> Entreprise</li>
+          <li><span class="step-num">3</span> Devis</li>
+        </ol>
+
+        <!-- Barre de session (visible quand l'utilisateur est connecté) -->
+        <div class="userbar no-print" id="userbar" hidden>
+          <p>Connecté : <strong id="user-nom"></strong> <span class="who" id="user-email"></span></p>
+          <button class="btn btn-outline btn-small" type="button" id="deconnexion">Se déconnecter</button>
+        </div>
+
+        <!-- ===== ÉTAPE 1 : compte ===== -->
+        <section class="panel no-print" id="etape-compte" aria-labelledby="titre-compte">
+          <h2 id="titre-compte" tabindex="-1">Votre espace client</h2>
+
+          <div class="tabs" role="tablist" aria-label="Compte">
+            <button class="tab is-active" type="button" role="tab" id="tab-inscription" aria-selected="true" aria-controls="panneau-inscription">Créer un compte</button>
+            <button class="tab" type="button" role="tab" id="tab-connexion" aria-selected="false" aria-controls="panneau-connexion" tabindex="-1">Se connecter</button>
+          </div>
+
+          <div id="panneau-inscription" role="tabpanel" aria-labelledby="tab-inscription">
+          <form class="form" id="form-inscription" action="#" method="post">
+            <div class="field">
+              <label for="s-nom">Nom complet</label>
+              <input id="s-nom" name="nom" type="text" placeholder="Ex. : Salma Gharbi" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+              <label for="s-email">Adresse e-mail professionnelle</label>
+              <input id="s-email" name="email" type="email" placeholder="vous@entreprise.com" autocomplete="email" required>
+            </div>
+
+            <div class="field">
+              <label for="s-mdp">Mot de passe</label>
+              <div class="pw">
+                <input id="s-mdp" name="mdp" type="password" autocomplete="new-password" aria-describedby="force-texte" required>
+                <button class="pw-toggle" type="button" aria-label="Afficher le mot de passe" aria-pressed="false">Afficher</button>
+              </div>
+              <div class="strength" aria-hidden="true"><span></span></div>
+              <p class="strength-text" id="force-texte">8 caractères minimum, avec majuscule, minuscule et chiffre.</p>
+            </div>
+
+            <div class="field">
+              <label for="s-mdp2">Confirmer le mot de passe</label>
+              <input id="s-mdp2" name="mdp2" type="password" autocomplete="new-password" required>
+            </div>
+
+            <div class="consent">
+              <input id="s-rgpd" name="rgpd" type="checkbox" required>
+              <label for="s-rgpd">J'accepte que mes informations soient utilisées pour établir mon devis.</label>
+            </div>
+
+            <div class="hp" aria-hidden="true">
+              <label for="s-website">Ne pas remplir</label>
+              <input id="s-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button class="btn btn-block" type="submit">Créer mon compte</button>
+          </form>
+          </div>
+
+          <div id="panneau-connexion" role="tabpanel" aria-labelledby="tab-connexion" hidden>
+          <form class="form" id="form-connexion" action="#" method="post">
+            <div class="field">
+              <label for="c-email">Adresse e-mail</label>
+              <input id="c-email" name="email" type="email" placeholder="vous@entreprise.com" autocomplete="email" required>
+            </div>
+
+            <div class="field">
+              <label for="c-mdp">Mot de passe</label>
+              <div class="pw">
+                <input id="c-mdp" name="mdpConnexion" type="password" autocomplete="current-password" required>
+                <button class="pw-toggle" type="button" aria-label="Afficher le mot de passe" aria-pressed="false">Afficher</button>
+              </div>
+            </div>
+
+            <div class="hp" aria-hidden="true">
+              <label for="c-website">Ne pas remplir</label>
+              <input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button class="btn btn-block" type="submit">Me connecter</button>
+          </form>
+          </div>
+
+          <p class="demo-note">Projet pédagogique : votre compte et vos devis sont enregistrés dans la base MySQL du serveur local. Le mot de passe est haché par PHP (<code>password_hash</code>) et n'est jamais conservé en clair.</p>
+        </section>
+
+        <!-- ===== ÉTAPE 2 : entreprise ===== -->
+        <section class="panel no-print" id="etape-entreprise" aria-labelledby="titre-entreprise" hidden>
+          <h2 id="titre-entreprise" tabindex="-1">Les données de votre entreprise</h2>
+          <p class="section-intro" id="message-etape" role="status"></p>
+
+          <form class="form" id="form-entreprise" action="#" method="post">
+            <div class="field">
+              <label for="e-nom">Nom de l'entreprise</label>
+              <input id="e-nom" name="entreprise" type="text" placeholder="Ex. : Hôtel Les Dunes" autocomplete="organization" required>
+            </div>
+
+            <div class="field">
+              <label for="e-secteur">Secteur d'activité</label>
+              <select id="e-secteur" name="secteur" required>
+                <option value="" selected disabled>Choisir un secteur…</option>
+                <option value="hotel">Hôtellerie et restauration</option>
+                <option value="industrie">Industrie</option>
+                <option value="commerce">Commerce et grande distribution</option>
+                <option value="bureaux">Bureaux et services</option>
+                <option value="sante">Santé</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+
+            <div class="grid-3">
+              <div class="field">
+                <label for="e-sites">Nombre de sites</label>
+                <input id="e-sites" name="sites" type="number" min="1" max="50" step="1" inputmode="numeric" value="1" required>
+              </div>
+              <div class="field">
+                <label for="e-surface">Surface totale (m²)</label>
+                <input id="e-surface" name="surface" type="number" min="20" max="100000" step="any" inputmode="numeric" placeholder="Ex. : 1500" required>
+              </div>
+              <div class="field">
+                <label for="e-facture">Facture d'énergie (TND / mois)</label>
+                <input id="e-facture" name="facture" type="number" min="100" max="1000000" step="any" inputmode="decimal" placeholder="Ex. : 4500" required>
+              </div>
+            </div>
+
+            <fieldset class="services-choice" aria-describedby="services-erreur">
+              <legend>Services souhaités</legend>
+              <label class="choice">
+                <input type="checkbox" name="svc_audit" value="1" checked>
+                <span><strong>Audit énergétique</strong><br><span class="who">Diagnostic et plan d'économies</span></span>
+              </label>
+              <label class="choice">
+                <input type="checkbox" name="svc_suivi" value="1" checked>
+                <span><strong>Suivi intelligent</strong><br><span class="who">Tableau de bord et alertes</span></span>
+              </label>
+              <label class="choice">
+                <input type="checkbox" name="svc_conseil" value="1">
+                <span><strong>Conseil durable</strong><br><span class="who">Accompagnement des équipes</span></span>
+              </label>
+              <p class="field-error" id="services-erreur" hidden></p>
+            </fieldset>
+
+            <div class="hp" aria-hidden="true">
+              <label for="e-website">Ne pas remplir</label>
+              <input id="e-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button class="btn btn-block" type="submit" data-track="devis_calculer">Calculer mon devis</button>
+          </form>
+        </section>
+
+        <!-- ===== ÉTAPE 3 : devis ===== -->
+        <section class="panel panel-wide" id="etape-devis" aria-labelledby="titre-resultat" hidden>
+          <h2 id="titre-resultat" class="visually-hidden" tabindex="-1">Votre devis</h2>
+
+          <div class="quote" id="devis-contenu" aria-live="polite"></div>
+
+          <div class="quote-actions no-print">
+            <button class="btn" type="button" id="btn-imprimer" data-track="devis_imprimer">Imprimer / enregistrer en PDF</button>
+            <button class="btn btn-outline" type="button" id="btn-modifier">Modifier mes données</button>
+            <a class="btn btn-outline" href="../index.html#contact">Parler à un conseiller</a>
+          </div>
+
+          <section class="history no-print" id="historique" aria-labelledby="titre-historique" hidden>
+            <h3 id="titre-historique">Mes devis précédents</h3>
+            <ul id="historique-liste"></ul>
+          </section>
+        </section>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-bottom">
+      <p>© 2026 Voltia — Mini-projet HTML5, CSS3, JavaScript et PHP, ISSAT Sousse</p>
+      <a href="../index.html">Retour à l'accueil</a>
+    </div>
+  </footer>
+
+</body>
+</html>
